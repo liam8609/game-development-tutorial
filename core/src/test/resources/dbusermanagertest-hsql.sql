@@ -40,3 +40,4 @@ INSERT INTO FTP_USER (userid, userpassword, homedirectory) VALUES ('user3', 'D41
 -- password="admin"
 INSERT INTO FTP_USER (userid, userpassword, homedirectory) VALUES ('admin', '21232F297A57A5A743894A0E4A801FC3', 'home');
 
+
